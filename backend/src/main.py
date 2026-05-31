@@ -8,6 +8,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from src.core.config import settings
 from src.api.routers import prediction, monitor, metrics
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title=settings.app_name,
     description=(
